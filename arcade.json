@@ -1,0 +1,33 @@
+{
+	"name": "Platformer",
+	"version": "1.0.0.0",
+	"description": "",
+	"id": "",
+	"unique-id": "vif8lecm23j",
+	"viewport-width": 854,
+	"viewport-height": 480,
+	"author": "",
+	"email": "",
+	"website": "",
+	"orientations": "landscape",
+	"c2version": "244",
+	"c3version": "r466",
+	"ife": true,
+	"used-plugins": [
+		"Sprite",
+		"Particles",
+		"Tilemap",
+		"TiledBg",
+		"TextBox",
+		"Button",
+		"Audio",
+		"Text"
+	],
+	"used-behaviors": [
+		"solid",
+		"Platform",
+		"scrollto",
+		"Physics",
+		"Timer"
+	]
+}
